@@ -50,5 +50,5 @@ https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki
 https://docs.unity3d.com/ja/current/Manual/index.html
 * テラシュールブログ
 http://tsubakit1.hateblo.jp/
-*強火で進め
+* 強火で進め
 http://d.hatena.ne.jp/nakamura001/touch
