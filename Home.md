@@ -13,8 +13,8 @@ Unity Cloud Build(有料) と連動して利用すると、クラウド上でAnd
 * 反復
 ***
 ## Unityプログラミング
-### Unityとは
-Unity(無料)について解説します。
+### Unity Editor 入手先
+https://unity3d.com/jp/
 ### クラス、インスタンス
 Unity Editor上でクラス(のようなもの)、オブジェクトインスタンスを作成する手順を紹介します。
 ### ３D空間
