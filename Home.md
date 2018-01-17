@@ -36,6 +36,7 @@ Unity の UIについて説明します。
 ## Unity Editor によるプログラミング演習
 https://github.com/oosawak/ms-mockup/archive/master.zip
 ## おすすめ書籍•サイト
+https://unity3d.com/jp/learn
 ### 初心者向け
 * はじめてのUnity 玉転しゲーム(Unity公式)
 https://github.com/unity3d-jp/FirstTutorial/wiki
@@ -45,3 +46,7 @@ https://github.com/unity3d-jp/FirstTutorial/wiki
 https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki
 * Unityエキスパート養成読本[ゲーム開発の現場で役立つノウハウ満載! ] (Software Design plus) https://www.amazon.co.jp/dp/4774178586/ref=cm_sw_r_cp_api_uCXxAbMCZV1JS
 ### 上級者向け
+* 公式ドキュメント
+https://docs.unity3d.com/ja/current/Manual/index.html
+* テラシュールブログ
+http://tsubakit1.hateblo.jp/
