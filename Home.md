@@ -35,4 +35,13 @@ Unity Editor上でクラス(のようなもの)、オブジェクトインスタ
 Unity の UIについて説明します。
 ## Unity Editor によるプログラミング演習
 https://github.com/oosawak/ms-mockup/archive/master.zip
-## おすすめ書籍
+## おすすめ書籍•サイト
+### 初心者向け
+* はじめてのUnity 玉転しゲーム(Unity公式)
+https://github.com/unity3d-jp/FirstTutorial/wiki
+* Unityの教科書 Unity 2017完全対応版  2D&3Dスマートフォンゲーム入門講座 (Entertainment&IDEA) https://www.amazon.co.jp/dp/4797393521/ref=cm_sw_r_cp_api_bzXxAb22TCZ9Q
+### 中級者向け
+* 2Dシューティングゲーム(Unity公式)
+https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki
+* Unityエキスパート養成読本[ゲーム開発の現場で役立つノウハウ満載! ] (Software Design plus) https://www.amazon.co.jp/dp/4774178586/ref=cm_sw_r_cp_api_uCXxAbMCZV1JS
+### 上級者向け
